@@ -17,7 +17,6 @@ app.mount("/images", StaticFiles(directory=IMAGES_DIR), name="images")
 def debug_env():
     return {
         "hf_token_present": bool(settings.hf_token),
-        "hf_token_prefix": settings.hf_token[:6] if settings.hf_token else "",
         "hf_model": settings.hf_sdxl_model,
         "ollama_model": settings.ollama_model
     }
